@@ -1,0 +1,6 @@
+generated/
+data/experiment_A.csv
+data/experiment_B.csv
+*.asv
+*.m~
+.DS_Store

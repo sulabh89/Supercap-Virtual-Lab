@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the verified archived release and associated manuscript."
+title: "Supercap Virtual Lab: MATLAB Simulator for RLS Parameter Identification, Multistate Kalman Estimation and RC Model Selection"
+type: software
+version: 1.4.3
+authors:
+  - name: "Supercap Virtual Lab contributors"
+license: MIT
+repository-code: "https://github.com/sulabh89/Virtual-Simulator-for-Parameter-Estimation-and-Best-Fit-RC-Model-Selection-for-Supercapacitors-"
