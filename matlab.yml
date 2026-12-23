@@ -1,0 +1,28 @@
+name: MATLAB reproducibility checks
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify all eight processed laboratory files
+        run: |
+          for stem in experiment_A_100ms experiment_A_200ms experiment_A_500ms experiment_B_200ms; do
+            test -s "data/$stem.csv" && test -s "data/$stem.json" || exit 1
+          done
+      - uses: matlab-actions/setup-matlab@v3
+        with:
+          release: R2024b
+      - uses: matlab-actions/run-command@v3
+        with:
+          command: set(groot,'DefaultFigureVisible','off'); DEMO_ONLY; assert(height(report.metrics)==4); Run_Supercap_Lab('all');
+      - name: Check laboratory entry point
+        uses: matlab-actions/run-command@v3
+        with:
+          command: set(groot,'DefaultFigureVisible','off'); Run_Real_Experiments();
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: matlab-results
+          path: generated/baseline/synthetic_metrics.csv
