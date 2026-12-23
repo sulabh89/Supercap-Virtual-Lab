@@ -1,0 +1,110 @@
+[
+  {
+    "dataset": "Synthetic 0.1 V noise",
+    "condition_number": 7.427735477391921,
+    "singular_values": [
+      1.5483513114523888,
+      1.344410897561255,
+      0.8033888055582576,
+      0.3260066604699399,
+      0.20845536518702965
+    ],
+    "n": 9655,
+    "parameters": [
+      {
+        "parameter": "C_F",
+        "estimate": 17.59986235575592,
+        "p025": 17.597807693812143,
+        "median": 17.59972965450475,
+        "p975": 17.601553729107234,
+        "lower_bound_fraction": null
+      },
+      {
+        "parameter": "Rs_ohm",
+        "estimate": 0.031143267026419605,
+        "p025": 0.030131467025946324,
+        "median": 0.031062525295137738,
+        "p975": 0.03219994236009659,
+        "lower_bound_fraction": null
+      },
+      {
+        "parameter": "Rp_fast_ohm",
+        "estimate": 0.019535834214785514,
+        "p025": 0.01859035885395437,
+        "median": 0.019569301340072953,
+        "p975": 0.020482804472859384,
+        "lower_bound_fraction": 0.0
+      },
+      {
+        "parameter": "Rp_intermediate_ohm",
+        "estimate": 1e-06,
+        "p025": 1e-06,
+        "median": 0.00015272279828497273,
+        "p975": 0.0015826127415575948,
+        "lower_bound_fraction": 0.455
+      },
+      {
+        "parameter": "Rp_slow_ohm",
+        "estimate": 0.9047199728372057,
+        "p025": 0.8993362627590828,
+        "median": 0.9040169709024508,
+        "p975": 0.9072890334206705,
+        "lower_bound_fraction": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "Physical 60% calibration",
+    "condition_number": 130.90272064634098,
+    "singular_values": [
+      1.8624394909786584,
+      1.2077505088023093,
+      0.22454726472502518,
+      0.14843837275820473,
+      0.014227660676437725
+    ],
+    "n": 1624,
+    "parameters": [
+      {
+        "parameter": "C_F",
+        "estimate": 15.611805530570992,
+        "p025": 15.582460554593732,
+        "median": 15.640236297719575,
+        "p975": 16.313067809139692,
+        "lower_bound_fraction": null
+      },
+      {
+        "parameter": "Rs_ohm",
+        "estimate": 0.030160522468646863,
+        "p025": 0.015428925205651608,
+        "median": 0.030819370796664747,
+        "p975": 0.044610970983443125,
+        "lower_bound_fraction": null
+      },
+      {
+        "parameter": "Rp_fast_ohm",
+        "estimate": 0.015623387863128571,
+        "p025": 1e-06,
+        "median": 0.013625076881883896,
+        "p975": 0.026856828172316913,
+        "lower_bound_fraction": 0.03
+      },
+      {
+        "parameter": "Rp_intermediate_ohm",
+        "estimate": 1e-06,
+        "p025": 1e-06,
+        "median": 1e-06,
+        "p975": 0.039038075455025155,
+        "lower_bound_fraction": 0.815
+      },
+      {
+        "parameter": "Rp_slow_ohm",
+        "estimate": 1e-06,
+        "p025": 1e-06,
+        "median": 1e-06,
+        "p975": 0.9107244183600406,
+        "lower_bound_fraction": 0.645
+      }
+    ]
+  }
+]

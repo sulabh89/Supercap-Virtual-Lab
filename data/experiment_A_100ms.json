@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "dt_s": 0.1,
+  "raw_rows": 638525,
+  "raw_duration_s": 545.5835420000003,
+  "first_bin_time_s": 0.9500000000000001,
+  "missing_bins": [
+    23,
+    23,
+    23,
+    118,
+    0,
+    0
+  ],
+  "direction_ref_agreement": 0.9760174931226635,
+  "channel_timing": [
+    {
+      "channel": "current magnitude",
+      "records": 50983,
+      "median_spacing_ms": 10.102000000188127,
+      "p95_spacing_ms": 15.107700006410578,
+      "fraction_spacing_le_nominal_fast_tau": 0.0007649758738378251
+    },
+    {
+      "channel": "terminal voltage",
+      "records": 32192,
+      "median_spacing_ms": 10.587000004306901,
+      "p95_spacing_ms": 32.545999998546904,
+      "fraction_spacing_le_nominal_fast_tau": 0.0005280979155664626
+    },
+    {
+      "channel": "direction flag",
+      "records": 557,
+      "median_spacing_ms": 1000.3269999979238,
+      "p95_spacing_ms": 1002.1557500003837,
+      "fraction_spacing_le_nominal_fast_tau": 0.0
+    }
+  ],
+  "source": "Author-supplied laboratory telemetry, processed with documented binning and reconstructed current direction",
+  "raw_sha256": "2733248efb8ac41b1946c66e0974094d5bf53a8760ed9cf3a0eb1eb036441756"
+}

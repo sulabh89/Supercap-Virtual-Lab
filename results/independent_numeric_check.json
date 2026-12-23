@@ -1,0 +1,120 @@
+{
+  "verification": "Independent numerical implementation of the documented equations, not native MATLAB execution",
+  "data": "Exact SHA-256 matches to both original laboratory CSVs; all four compact records round-trip without numeric loss",
+  "counts": {
+    "A_training": 1624,
+    "A_held_out": 1077,
+    "B_independent": 6071
+  },
+  "fixed_pole_RLS_KF": [
+    {
+      "order": 0,
+      "q": 10,
+      "A_open_loop": 5.883053782258175,
+      "B_open_loop": 29.822966276788556,
+      "A_KF": 0.15087074666492314,
+      "B_KF": 0.11063153760706476
+    },
+    {
+      "order": 1,
+      "q": 1,
+      "A_open_loop": 5.900712384489999,
+      "B_open_loop": 29.978132266873025,
+      "A_KF": 0.23465732652180957,
+      "B_KF": 0.1349863577280036
+    },
+    {
+      "order": 2,
+      "q": 1,
+      "A_open_loop": 5.900715444931637,
+      "B_open_loop": 29.9781288452916,
+      "A_KF": 0.23465728598817412,
+      "B_KF": 0.13498635495354724
+    },
+    {
+      "order": 3,
+      "q": 1,
+      "A_open_loop": 5.9007247227043935,
+      "B_open_loop": 29.978120396159877,
+      "A_KF": 0.23465697873319985,
+      "B_KF": 0.13498634291837489
+    }
+  ],
+  "nonlinear_frozen_parameters_check": [
+    {
+      "hypothesis": "constant C",
+      "A_open_loop": 5.900724495885181,
+      "B_open_loop": 29.97812047312863
+    },
+    {
+      "hypothesis": "offset only",
+      "A_open_loop": 5.305520748954748,
+      "B_open_loop": 24.62038499699294
+    },
+    {
+      "hypothesis": "initial polarization only",
+      "A_open_loop": 5.900724719016312,
+      "B_open_loop": 29.978120365949703
+    },
+    {
+      "hypothesis": "voltage-dependent C",
+      "A_open_loop": 5.5455590291679195,
+      "B_open_loop": 29.653498340008735
+    },
+    {
+      "hypothesis": "offset + voltage-dependent C",
+      "A_open_loop": 1.369564796191317,
+      "B_open_loop": 8.076889416047965
+    },
+    {
+      "hypothesis": "all three corrections",
+      "A_open_loop": 1.2118346692701372,
+      "B_open_loop": 4.799445417431467
+    }
+  ],
+  "selected_nonlinear_refit": {
+    "A_open_loop_RMSE_V": 1.3695647792366537,
+    "B_open_loop_RMSE_V": 8.07688910195563,
+    "parameters": [
+      16.026086069752658,
+      0.044916937582234036,
+      0.004504285758360003,
+      0.02993368478385276,
+      1e-06,
+      0.40770509216753137,
+      0.10805658311158672,
+      0.0
+    ]
+  },
+  "native_matlab": "Not available in the editing environment; MATLAB Actions and native user tests are provided.",
+  "synthetic_clean_two_rate_RLS": [
+    {
+      "order": 0,
+      "joint_rmse": 0.5963397912615628,
+      "slow_clean_rmse": 0.8607179181930553,
+      "fast_clean_rmse": 0.2636139932069085,
+      "bic": -9963.850821930033
+    },
+    {
+      "order": 1,
+      "joint_rmse": 0.0560667758640103,
+      "slow_clean_rmse": 0.0244757067779663,
+      "fast_clean_rmse": 0.17138866299185862,
+      "bic": -55608.67556399151
+    },
+    {
+      "order": 2,
+      "joint_rmse": 0.0006354244878918544,
+      "slow_clean_rmse": 0.0007947173251303515,
+      "fast_clean_rmse": 0.0005096406114449879,
+      "bic": -142108.4050906987
+    },
+    {
+      "order": 3,
+      "joint_rmse": 1.0253602886277463e-07,
+      "slow_clean_rmse": 1.625660868988969e-07,
+      "fast_clean_rmse": 5.192816472550316e-08,
+      "bic": -310710.9502212901
+    }
+  ]
+}

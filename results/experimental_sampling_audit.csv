@@ -1,0 +1,4 @@
+channel,records,median_spacing_ms,p95_spacing_ms,fraction_spacing_le_nominal_fast_tau
+current magnitude,50983,10.102,15.107699999999983,0.0007649758738378251
+terminal voltage,32192,10.587,32.546,0.0005280979155664626
+direction flag,557,1000.327,1002.15575,0.0

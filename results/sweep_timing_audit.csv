@@ -1,0 +1,3 @@
+channel,changes,median_gap_ms,minimum_gap_ms,fraction_le_0_5_ms,min_value,max_value
+I_sc_A,14482,25.086,19.989,0,0.234382152557373,81.12551879882812
+V_sc_V,7928,31.65,19.999,0,167.7515106201172,367.7051086425781
